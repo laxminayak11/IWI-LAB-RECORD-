@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+/* Mobile-first: Default styles for all devices (e.g., mobile) */
+.container {
+  display: flex;
+  flex-direction: column; /* Stack items vertically on mobile */
+  width: 100%; /* Flexible unit */
+}
+
+.item {
+  padding: 1rem; /* Flexible unit (relative to root font size) */
+  margin: 0.5em; /* Flexible unit (relative to parent font size) */
+  background-color: #f2f2f2;
+  border: 1px solid #ccc;
+}
+
+/* Media Query: Styles for screens wider than 600px (e.g., tablets/desktops) */
+@media (min-width: 600px) {
+  .container {
+    flex-direction: row; /* Display items horizontally on larger screens */
+    justify-content: space-around;
+  }
+  .item {
+    flex: 1; /* Flexible unit: items take up equal space */
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="item">Item 1</div>
+  <div class="item">Item 2</div>
+  <div class="item">Item 3</div>
+</div>
+
+</body>
+</html>

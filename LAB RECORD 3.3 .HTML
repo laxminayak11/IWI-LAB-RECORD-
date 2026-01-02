@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Functions and Scope</title>
+</head>
+<body>
+
+<h2>JavaScript: User-Defined Functions & Scope</h2>
+
+<script>
+    /* ---------- USER-DEFINED FUNCTION ---------- */
+    function addNumbers(a, b) {
+        return a + b;
+    }
+
+    // Function Invocation
+    let sum = addNumbers(10, 20);
+    document.write("Sum using user-defined function: " + sum + "<br><br>");
+
+    /* ---------- VAR SCOPE ---------- */
+    var x = 10;
+
+    if (true) {
+        var x = 20;   // var has function scope
+        document.write("Value of x inside block (var): " + x + "<br>");
+    }
+
+    document.write("Value of x outside block (var): " + x + "<br><br>");
+
+    /* ---------- LET SCOPE ---------- */
+    let y = 30;
+
+    if (true) {
+        let y = 40;   // let has block scope
+        document.write("Value of y inside block (let): " + y + "<br>");
+    }
+
+    document.write("Value of y outside block (let): " + y + "<br><br>");
+
+    /* ---------- CONST SCOPE ---------- */
+    const z = 50;
+    document.write("Value of z (const): " + z + "<br>");
+
+    // z = 60;  // ❌ Not allowed (const cannot be reassigned)
+</script>
+
+</body>
+</html>

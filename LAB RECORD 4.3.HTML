@@ -1,0 +1,25 @@
+<html>
+<body>
+<h2>Event Listener Example</h2>
+<button id="myBtn">Click Me</button>
+<p id="message"></p>
+<input type="text" id="textBox" placeholder="Type something..." />
+<br><br>
+<button id="removeBtn">Remove Click Event</button>
+<script>
+function showMessage() {
+    document.getElementById("message").innerHTML = "Button was clicked!";
+}
+document.getElementById("myBtn").addEventListener("click", showMessage);
+document.getElementById("textBox").addEventListener("keyup", function(event) {
+    document.getElementById("message").innerHTML =
+        "You typed: " + event.key;
+});
+document.getElementById("removeBtn").addEventListener("click", function() {
+    document.getElementById("myBtn").removeEventListener("click", showMessage);
+    document.getElementById("message").innerHTML =
+        "Click event removed from the button!";
+});
+</script>
+</body>
+</html>

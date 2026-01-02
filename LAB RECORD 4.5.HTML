@@ -1,0 +1,53 @@
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Simple Canvas Drawing</title>
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      background: rgba(0,0,0,0.12);
+      font-family: sans-serif;
+    }
+    .card {
+      background: teal;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+      padding: 16px;
+    }
+    canvas {
+      display: block;
+      border-radius: 8px;
+      width: 720px;        
+      height: 480px;
+    }
+    @media (max-width: 800px) {
+      canvas { width: 320px; height: 213px; } 
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h3>Simple Canvas Drawing</h3>
+    <canvas id="scene" width="960" height="640"></canvas>
+  </div>
+<script>
+const canvas = document.getElementById('scene');
+const ctx = canvas.getContext('2d');
+function roundedRect(x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + w, y,     x + w, y + h, r);
+  ctx.arcTo(x + w, y + h, x,     y + h, r);
+  ctx.arcTo(x,     y + h, x,     y,     r);
+  ctx.arcTo(x,     y,     x + w, y,     r);
+  ctx.closePath();
+}
+const sky = ctx.createLinearGradient(0, 0, 0, canvas.height * 0.6);
+sky.addColorStop(0, '#87CEEB');
+</script>
+</body>
+</html>

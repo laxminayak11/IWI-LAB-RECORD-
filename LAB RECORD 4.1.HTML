@@ -1,0 +1,29 @@
+<html>
+<head>
+    <title>DOM Manipulation Demo</title>
+</head>
+<body>
+<h2 id="title">Original Heading</h2>
+<p class="info">This is the first paragraph.</p>
+<p class="info">This is the second paragraph.</p>
+<button id="btn1">Change Heading (getElementById)</button>
+<button id="btn2">Highlight First Paragraph (querySelector)</button>
+<button id="btn3">Change Content (innerHTML)</button>
+<div id="box" style="margin-top:20px; padding:10px; border:1px solid black;">
+    This is a box.
+</div>
+<script>
+document.getElementById("btn1").addEventListener("click", function () {
+    document.getElementById("title").style.color = "blue";
+    document.getElementById("title").innerHTML = "Heading Changed!";
+});
+document.getElementById("btn2").addEventListener("click", function () {
+    let firstPara = document.querySelector(".info");   // selects first .info paragraph
+    firstPara.style.background = "yellow";
+});
+document.getElementById("btn3").addEventListener("click", function () {
+    document.getElementById("box").innerHTML = "<b>Content changed using innerHTML!</b>";
+});
+</script>
+</body>
+</html>

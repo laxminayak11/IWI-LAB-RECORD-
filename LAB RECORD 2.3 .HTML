@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* Universal Selector: applies to all elements */
+* {
+  font-family: sans-serif;
+}
+
+/* Class Selector: applies to elements with the class "my-class" */
+.my-class {
+  color: blue;
+}
+
+/* ID Selector: applies to the unique element with ID "my-id" */
+#my-id {
+  background-color: lightgray;
+}
+
+/* Descendant Selector: applies to 'p' elements inside 'div' elements */
+div p {
+  font-style: italic;
+}
+
+/* Group Selector: applies the same style to h1 and h2 elements */
+h1, h2 {
+  border-bottom: 2px solid red;
+}
+</style>
+</head>
+<body>
+
+<h1>Heading 1</h1>
+<h2>Heading 2</h2>
+
+<div id="my-id">
+  This div has an ID.
+  <p class="my-class">This is a paragraph inside the div, with a class.</p>
+</div>
+
+<p>This paragraph is not inside a div.</p>
+
+</body>
+</html>

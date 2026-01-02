@@ -1,0 +1,27 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<style>
+.highlight { background-color: pink;}
+</style>
+
+<p id="text">Toggle me!</p>
+<button onclick="toggleVisibility()">Show/Hide</button>
+<button onclick="toggleClass()">Toggle Highlight</button>
+
+<script>
+  function toggleVisibility() {
+    const el = document.getElementById("text");
+    el.style.display = (el.style.display === "none")? "block": "none";
+}
+
+  function toggleClass() {
+    document.getElementById("text").classList.toggle("highlight");
+}
+</script>
+</body>
+</html>

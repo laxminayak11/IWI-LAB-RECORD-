@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Example</title>
+
+    <!-- Internal CSS: Styles applied using the <style> tag within the <head> section -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 20px;
+        }
+
+        h2 {
+            color: darkblue;
+            border-bottom: 2px solid darkblue;
+            padding-bottom: 5px;
+        }
+
+        .internal-p {
+            color: #333;
+            font-size: 16px;
+        }
+    </style>
+
+    <!-- External CSS: Links to an external stylesheet named 'styles.css' -->
+    <!-- Make sure you have a file named 'styles.css' in the same directory -->
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+    <!-- Inline CSS: Styles applied directly to the element using the 'style' attribute -->
+    <h1 style="color: white; background-color: #4CAF50; padding: 10px; border-radius: 5px;">
+        Inline CSS Example
+    </h1>
+    <p style="font-size: 18px; color: green;">
+        This paragraph uses inline CSS to change its font size and color.
+    </p>
+
+    <h2>Internal CSS Example</h2>
+    <p class="internal-p">
+        This paragraph uses internal CSS (defined in the head section) for its styling.
+    </p>
+
+    <h2>External CSS Example</h2>
+    <p class="external-p">
+        This paragraph is styled using an external CSS file named 'styles.css'.
+    </p>
+
+</body>
+</html>

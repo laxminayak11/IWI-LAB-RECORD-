@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Elements Demonstration: Links, Images, and Lists</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            color: #333;
+        }
+        h1, h2 {
+            color: #0056b3;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Demonstrating Basic HTML Elements</h1>
+        <p>This page showcases how to use HTML links, images, and various list types.</p>
+
+        <!-- Section 1: HTML Links -->
+        <section id="links">
+            <h2>1. Hyperlinks (Anchor Tags)</h2>
+            <p>Links allow navigation between pages and resources. They can be absolute (external) or relative (internal to the site).</p>
+            <ul>
+                <li>Visit the official [Mozilla Developer Network (MDN) documentation](developer.mozilla.org) for more information on anchor tags. (Opens in a new tab using the <code>target="_blank"</code> attribute).</li>
+                <li>Go to the [top of this page](#top) using an internal page anchor link.</li>
+            </ul>
+        </section>
+
+        <!-- Section 2: Images -->
+        <section id="images">
+            <h2>2. Images</h2>
+            <p>The <code>&lt;img&gt;</code> tag embeds an image. The <code>src</code> attribute specifies the path, and the <code>alt</code> attribute provides alternative text for accessibility.</p>
+            <figure>
+                <!-- A placeholder image is used here for demonstration -->
+                <img src="c:\Users\hp\Pictures\KRISHA WALLPAPER.jpg" alt="A scenic view of a lake and mountains, provided by Lorem Picsum placeholder service.">
+                <figcaption>A placeholder image demonstrating the <code>&lt;img&gt;</code> tag.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Section 3: Lists -->
+        <section id="lists">
+            <h2>3. Lists (Ordered, Unordered, and Nested)</h2>
+            <p>HTML supports several list formats to structure information clearly.</p>
+
+            <h3>3.1 Unordered List (<code>&lt;ul&gt;</code>)</h3>
+            <p>Items in an unordered list are typically marked with bullet points.</p>
+            <ul>
+                <li>HTML (HyperText Markup Language)</li>
+                <li>CSS (Cascading Style Sheets)</li>
+                <li>JavaScript (The scripting language for the web)</li>
+            </ul>
+
+            <h3>3.2 Ordered List (<code>&lt;ol&gt;</code>)</h3>
+            <p>Items in an ordered list are numbered.</p>
+            <ol>
+                <li>Plan the webpage structure.</li>
+                <li>Add content (text, links, images).</li>
+                <li>Style the page with CSS.</li>
+                <li>Test for accessibility and responsiveness.</li>
+            </ol>
+
+            <h3>3.3 Nested List (Combined)</h3>
+            <p>Lists can be nested inside one another to create hierarchical structures.</p>
+            <ul>
+                <li><strong>Web Technologies</strong>
+                    <ol>
+                        <li>Front-End Development
+                            <ul>
+                                <li>HTML5</li>
+                                <li>CSS3</li>
+                                <li>React JS</li>
+                            </ul>
+                        </li>
+                        <li>Back-End Development
+                            <ul>
+                                <li>Node.js</li>
+                                <li>Python (Django/Flask)</li>
+                                <li>Databases (SQL/NoSQL)</li>
+                            </ul>
+                        </li>
+                    </ol>
+                </li>
+                <li><strong>Design Principles</strong>
+                    <ul>
+                        <li>UX (User Experience)</li>
+                        <li>UI (User Interface)</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>

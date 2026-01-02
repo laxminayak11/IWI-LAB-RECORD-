@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Structured Web Page Example</title>
+    <style>
+        /* Basic CSS for visualization */
+        body { font-family: sans-serif; margin: 0; padding: 0; line-height: 1.6; }
+        header, nav, main, article, section, aside, footer { padding: 1em; margin: 0.5em; border: 1px solid #ccc; }
+        header { background: #f4f4f4; text-align: center; }
+        nav ul { list-style: none; padding: 0; display: flex; justify-content: center; }
+        nav ul li a { margin: 0 1em; text-decoration: none; color: #333; }
+        main { display: flex; }
+        article { flex: 2; }
+        aside { flex: 1; background: #e9e9e9; }
+        footer { text-align: center; background: #f4f4f4; }
+    </style>
+</head>
+<body>
+
+    <!-- Header: Contains branding and main heading -->
+    <header>
+        <h1>Welcome to My Structured Website</h1>
+    </header>
+
+    <!-- Navigation: Main menu links -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area: Contains the primary content -->
+    <main>
+        <!-- Article: Independent, self-contained content (e.g., a blog post) -->
+        <article>
+            <h2>Understanding Semantic HTML</h2>
+            <p>Semantic HTML elements describe the meaning of the content they wrap. Using them correctly helps search engines and assistive technologies better interpret the page structure.</p>
+            
+            <!-- Section: Grouping related content within the article -->
+            <section>
+                <h3>Key Benefits</h3>
+                <ul>
+                    <li>Improved accessibility for screen readers.</li>
+                    <li>Better SEO (Search Engine Optimization).</li>
+                    <li>Easier maintenance and readability of code.</li>
+                </ul>
+            </section>
+        </article>
+
+        <!-- Aside: Content related to the main content but separate from the flow (e.g., a sidebar, ads) -->
+        <aside>
+            <h3>Related Links</h3>
+            <p>Check out more resources on web development best practices.</p>
+            <ul>
+                <li>[MDN Web Docs](developer.mozilla.org) on HTML elements</li>
+                <li>[W3C](www.w3.org) information on web standards</li>
+            </ul>
+        </aside>
+    </main>
+
+    <!-- Footer: Bottom of the page (e.g., copyright, contact info) -->
+    <footer>
+        <p>&copy; 2026 Structured Web Page Example. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
